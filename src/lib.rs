@@ -34,6 +34,7 @@ use report::{Regulation, Requirement};
 use report_exposure::{Exposure, Reach};
 
 /// The Yarovaya Law, as it stands in the laws it amended.
+#[derive(Clone, Copy, Debug)]
 pub struct YarovayaLaw;
 
 const REQUIREMENTS: &[&dyn Requirement] = &[

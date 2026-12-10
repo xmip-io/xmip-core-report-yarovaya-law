@@ -14,7 +14,8 @@ fn it_names_each_requirement_once_cites_it_and_judges_nothing() {
 
 #[test]
 fn it_probes_the_four_exposures_and_the_wire_each_cited_by_its_federal_law() {
-    let probed = Composed::of(LOCATIONS).probed_with(Box::new(YarovayaLaw));
+    let composed = Composed::of(LOCATIONS);
+    let probed = composed.probed_with(&YarovayaLaw);
     assert!(probed.title().contains("374-FZ"), "{}", probed.title());
     assert!(
         probed
